@@ -98,17 +98,7 @@ supplementary_materials/
 │   └── pulsating_fields_solutions_[WRONG_B_TERM_SIGN].pdf
 │
 └── chapter_4/
-    ├── boundary_conditions.h
-    ├── constants.h
-    ├── convergence.h
-    ├── evolution.h
-    ├── health_check.h
-    ├── initial_distribution.h
-    ├── io.h
-    ├── main.cpp
-    ├── run.sh
-    ├── streaming.h
-    └── utility_plotters/
+    ├── Lattice Boltzmann Code
 ```
 
 ### Глава 2. Термокапиллярная конвекция тонких пленок
@@ -137,25 +127,14 @@ supplementary_materials/
 
 Содержит реализацию метода решеточных уравнений Больцмана (LBM) на языке C++, использованную для прямого численного моделирования динамики межфазной границы под воздействием вертикальных вибраций.
 
-Программная реализация разделена на отдельные заголовочные файлы:
-
-- `main.cpp` — основной файл запуска вычислений.
-- `constants.h` — параметры модели и численные константы.
-- `initial_distribution.h` — инициализация функций распределения.
-- `evolution.h` — эволюция функций распределения.
-- `streaming.h` — этап переноса (streaming).
-- `boundary_conditions.h` — граничные условия.
-- `convergence.h` — процедуры, связанные с контролем сходимости.
-- `health_check.h` — диагностика численной схемы и проверки согласованности.
-- `io.h` — операции ввода-вывода.
-- `utility_plotters/` — вспомогательные скрипты для визуализации и постобработки результатов.
-- `run.sh` — скрипт запуска вычислений.
 
 ## Связанные репозитории
 
 В этом разделе представлены отдельные программные проекты, связанные с тематикой диссертационной работы и используемые в исследованиях.
 
 - **[stiff_eqs_solver](https://github.com/ivanwolodin/stiff_eqs_solver)** — численное решение жестких дифференциальных уравнений и осредненной системы уравнений динамики тонких жидких пленок под действием вертикальных вибраций на основе библиотеки `py-pde`.
+
+- **[Phase-field Lattice Boltzmann Code](https://github.com/ivanwolodin/LB_phase_field_isothermal_SRT)** - код на языке С++, реализующий метод фазового поля методом решеточных уравнений Больцмана
 
 ---
 
@@ -259,17 +238,7 @@ supplementary_materials/
 │   └── pulsating_fields_solutions_[WRONG_B_TERM_SIGN].pdf
 │
 └── chapter_4/
-    ├── boundary_conditions.h
-    ├── constants.h
-    ├── convergence.h
-    ├── evolution.h
-    ├── health_check.h
-    ├── initial_distribution.h
-    ├── io.h
-    ├── main.cpp
-    ├── run.sh
-    ├── streaming.h
-    └── utility_plotters/
+    ├── Lattice Boltzmann Code
 ```
 
 ### Chapter 2. Thermocapillary Convection in Thin Films
@@ -298,19 +267,6 @@ Contains scripts and computational results related to the investigation of magne
 
 Contains a C++ implementation of the lattice Boltzmann method (LBM) used for direct numerical simulations of interfacial dynamics under vertical vibrations.
 
-The implementation is divided into separate header files:
-
-- `main.cpp` — main simulation entry point.
-- `constants.h` — model parameters and numerical constants.
-- `initial_distribution.h` — initialization of the distribution functions.
-- `evolution.h` — evolution of the distribution functions.
-- `streaming.h` — streaming step.
-- `boundary_conditions.h` — boundary conditions.
-- `convergence.h` — convergence-related procedures.
-- `health_check.h` — numerical diagnostics and consistency checks.
-- `io.h` — input/output operations.
-- `utility_plotters/` — auxiliary plotting and post-processing scripts.
-- `run.sh` — simulation execution script.
 
 ## Related Repositories
 
@@ -318,3 +274,4 @@ This section lists standalone software projects related to the subject of this d
 
 - **[stiff_eqs_solver](https://github.com/ivanwolodin/stiff_eqs_solver)** — numerical solution of stiff differential equations and the averaged system governing the dynamics of thin liquid films under vertical vibrations, implemented using the `py-pde` library.
 
+- **[Phase-field Lattice Boltzmann Code](https://github.com/ivanwolodin/LB_phase_field_isothermal_SRT)** - С++ code for phase-field Lattice Boltzmann Method
